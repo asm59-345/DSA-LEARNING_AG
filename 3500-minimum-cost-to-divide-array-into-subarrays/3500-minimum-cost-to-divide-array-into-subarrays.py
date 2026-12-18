@@ -1,25 +1,19 @@
+from itertools import accumulate
+
 class Solution:
     def minimumCost(self, nums: List[int], cost: List[int], k: int) -> int:
         n = len(nums)
+        pn = list(accumulate(nums, initial=0))
+        pc = list(accumulate(cost, initial=0))
+        total = pc[n]
 
-        pref_nums = [0] * (n + 1)
-        pref_cost = [0] * (n + 1)
-
-        for i in range (n):
-            pref_nums[i + 1] = pref_nums[i] + nums[i]
-            pref_cost[i + 1] = pref_cost[i] + cost[i]
-        total_cost = pref_cost[n]
-
-        dp = [float('inf')] * (n+1)
-        dp[0] = 0
+        dp = [0] + [float('inf')] * n
 
         for r in range(1, n + 1):
-            for l in range(r):
-                sub_cost = pref_cost[r] - pref_cost[l]
-                suffix_cost = total_cost - pref_cost[l]
+            dp[r] = min(
+                dp[l] + pn[r] * (pc[r] - pc[l]) + k * (total - pc[l])
 
-                current = dp[l] + pref_nums[r] * sub_cost + k * suffix_cost
-                if current < dp[r]:
-                    dp[r] = current
-
+                for l in range(r)
+            )
+            
         return dp[n]
