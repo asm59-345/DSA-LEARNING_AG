@@ -114,6 +114,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2301-match-substring-after-replacement](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2334-subarray-with-elements-greater-than-varying-threshold](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/2334-subarray-with-elements-greater-than-varying-threshold/) | Hard |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/2497-maximum-star-sum-of-a-graph/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
@@ -273,6 +274,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/2497-maximum-star-sum-of-a-graph/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
@@ -388,6 +390,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2333-minimum-sum-of-squared-difference](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/2497-maximum-star-sum-of-a-graph/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/2948-make-lexicographically-smallest-array-by-swapping-elements/) | Medium |
@@ -700,6 +703,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0023-merge-k-sorted-lists](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/2497-maximum-star-sum-of-a-graph/) | Medium |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
@@ -771,6 +775,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1791-find-center-of-star-graph](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/2076-process-restricted-friend-requests/) | Hard |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/2497-maximum-star-sum-of-a-graph/) | Medium |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/asm59-345/DSA-LEARNING_AG/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Shortest Path
